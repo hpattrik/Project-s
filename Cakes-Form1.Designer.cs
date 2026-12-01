@@ -1,4 +1,4 @@
-﻿namespace Cakes
+namespace Cakes
 {
     partial class Form1
     {
@@ -50,7 +50,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(397, 74);
+            label1.Location = new Point(382, 78);
             label1.Name = "label1";
             label1.Size = new Size(33, 15);
             label1.TabIndex = 0;
@@ -59,7 +59,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(397, 103);
+            label2.Location = new Point(382, 107);
             label2.Name = "label2";
             label2.Size = new Size(33, 15);
             label2.TabIndex = 1;
@@ -68,7 +68,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(397, 134);
+            label3.Location = new Point(382, 138);
             label3.Name = "label3";
             label3.Size = new Size(33, 15);
             label3.TabIndex = 2;
@@ -77,7 +77,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(397, 167);
+            label4.Location = new Point(382, 171);
             label4.Name = "label4";
             label4.Size = new Size(33, 15);
             label4.TabIndex = 3;
@@ -86,7 +86,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(397, 198);
+            label5.Location = new Point(382, 202);
             label5.Name = "label5";
             label5.Size = new Size(33, 15);
             label5.TabIndex = 4;
@@ -97,7 +97,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI Black", 21.75F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 238);
             label6.ForeColor = Color.FromArgb(255, 128, 0);
-            label6.Location = new Point(204, 20);
+            label6.Location = new Point(189, 24);
             label6.Name = "label6";
             label6.Size = new Size(141, 40);
             label6.TabIndex = 5;
@@ -106,18 +106,19 @@
             // 
             // button1
             // 
-            button1.Location = new Point(247, 250);
+            button1.Location = new Point(232, 254);
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 6;
             button1.Text = "RENDEL";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
+            button1.MouseClick += button1_MouseClick;
             // 
             // checkBox1
             // 
             checkBox1.AutoSize = true;
-            checkBox1.Location = new Point(102, 74);
+            checkBox1.Location = new Point(87, 78);
             checkBox1.Name = "checkBox1";
             checkBox1.Size = new Size(149, 19);
             checkBox1.TabIndex = 7;
@@ -128,7 +129,7 @@
             // checkBox2
             // 
             checkBox2.AutoSize = true;
-            checkBox2.Location = new Point(102, 103);
+            checkBox2.Location = new Point(87, 107);
             checkBox2.Name = "checkBox2";
             checkBox2.Size = new Size(140, 19);
             checkBox2.TabIndex = 8;
@@ -139,7 +140,7 @@
             // checkBox3
             // 
             checkBox3.AutoSize = true;
-            checkBox3.Location = new Point(102, 134);
+            checkBox3.Location = new Point(87, 138);
             checkBox3.Name = "checkBox3";
             checkBox3.Size = new Size(126, 19);
             checkBox3.TabIndex = 9;
@@ -150,7 +151,7 @@
             // checkBox4
             // 
             checkBox4.AutoSize = true;
-            checkBox4.Location = new Point(102, 167);
+            checkBox4.Location = new Point(87, 171);
             checkBox4.Name = "checkBox4";
             checkBox4.Size = new Size(156, 19);
             checkBox4.TabIndex = 10;
@@ -161,7 +162,7 @@
             // checkBox5
             // 
             checkBox5.AutoSize = true;
-            checkBox5.Location = new Point(102, 198);
+            checkBox5.Location = new Point(87, 202);
             checkBox5.Name = "checkBox5";
             checkBox5.Size = new Size(155, 19);
             checkBox5.TabIndex = 11;
@@ -171,7 +172,7 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(352, 70);
+            textBox1.Location = new Point(337, 74);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(39, 23);
             textBox1.TabIndex = 12;
@@ -179,28 +180,31 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(352, 99);
+            textBox2.Location = new Point(337, 103);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(39, 23);
             textBox2.TabIndex = 13;
+            textBox2.TextChanged += textBox2_TextChanged;
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(352, 131);
+            textBox3.Location = new Point(337, 135);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(39, 23);
             textBox3.TabIndex = 14;
+            textBox3.TextChanged += textBox3_TextChanged;
             // 
             // textBox4
             // 
-            textBox4.Location = new Point(352, 163);
+            textBox4.Location = new Point(337, 167);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(39, 23);
             textBox4.TabIndex = 15;
+            textBox4.TextChanged += textBox4_TextChanged;
             // 
             // textBox5
             // 
-            textBox5.Location = new Point(352, 194);
+            textBox5.Location = new Point(337, 198);
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(39, 23);
             textBox5.TabIndex = 16;
